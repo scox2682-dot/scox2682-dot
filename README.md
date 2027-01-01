@@ -11,6 +11,12 @@ I design the projects below and make the decisions. Claude Code does the buildin
 **[How I run a team of AI agents](https://github.com/scox2682-dot/ai-team-case-study)**
 A short case study: giving each agent one job, having them challenge each other's plans, and catching AI that agrees too easily.
 
+## Client work
+
+**Online store for a family-owned Arizona shop** (in progress, paid project)
+
+The shop sells one-of-a-kind pieces, so an online store can't sell the same item twice. I'm building the store, a quick way to mark a piece sold, and the videos that bring people to it. Real pieces are never changed by AI.
+
 ## Projects
 
 | Project | The problem it works on | See it |
